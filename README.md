@@ -1,1 +1,2 @@
-# Kurumi-Test
+# EMIYA-Archer-bot
+aku sayang emiya, emiya sayang aku
